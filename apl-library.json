@@ -1,0 +1,20 @@
+{
+  "name": "csvsort",
+  "package": "csvsort",
+  "version": "1.0.0",
+  "title": "مكتبة csvsort — مكتبة csvsort للغة APL للغة APL",
+  "description": "مكتبة csvsort للغة APL. كلمات عربية للغة APL تلف حزمة csvsort.",
+  "entry": "csvsort_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "csvsort"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "csvsort"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-csvsort"
+}
